@@ -7,5 +7,5 @@ import (
 )
 
 func main() {
-	fmt.Println("Task Tracker CLI")
+	cli.Run(os.Args)
 }
